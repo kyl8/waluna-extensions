@@ -1,7 +1,7 @@
 {
     "id":  "animefire",
     "name":  "AnimeFire",
-    "version":  "2.0.0",
+    "version":  "2.0.1",
     "file":  "./animefire.js",
     "description":  "AnimeFire API source with proxied HLS playlist streaming",
     "sourceType":  "anime",

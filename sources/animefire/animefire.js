@@ -1,3 +1,4 @@
+// Waluna AnimeFire source v2.0.1
 const SITE_URL = "https://animefire.one";
 const API_BASE = "https://api.animefire.one";
 const API_VERSION = "3";
@@ -71,10 +72,10 @@ async function fetchApiJson(path, queryParams = {}, options = {}) {
 
 function cleanQueryForApi(value) {
   return String(value || "")
-    .replace(/[×✕✖]/g, " x ")
+    .replace(/[Ã—âœ•âœ–]/g, " x ")
     .replace(/\((?:19|20)\d{2}\)/g, " ")
     .replace(/\b(?:19|20)\d{2}\b/g, " ")
-    .replace(/\b(?:tv|serie|série|legendado|dublado)\b/gi, " ")
+    .replace(/\b(?:tv|serie|sÃ©rie|legendado|dublado)\b/gi, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -95,7 +96,7 @@ function buildSearchQueries(query, context = {}) {
     if (!cleaned) continue;
 
     const candidates = [cleaned];
-    for (const sep of [":", " - ", " – ", " — "]) {
+    for (const sep of [":", " - ", " â€“ ", " â€” "]) {
       const idx = cleaned.indexOf(sep);
       if (idx > 2) candidates.push(cleaned.slice(0, idx).trim());
     }
@@ -272,7 +273,7 @@ function normalizeEpisodesPayload(animeId, payload) {
       const cleanSeason = Number.isFinite(season) && season > 0 ? season : undefined;
       const firstEp = cleanSeason ? seasonFirstMap.get(cleanSeason) : undefined;
       const num = firstEp && firstEp > 1 ? firstEp + rawNum - 1 : rawNum;
-      const title = String(ep?.title || "").trim() || `Episódio ${rawNum}`;
+      const title = String(ep?.title || "").trim() || `EpisÃ³dio ${rawNum}`;
 
       return {
         id: epId,
@@ -424,7 +425,7 @@ function buildStreamObject(episodeId, stream, isSecondary) {
     url,
     quality: qualityKey,
     resolution: bestResolution,
-    title: `AnimeFire · ${audioName}`,
+    title: `AnimeFire Â· ${audioName}`,
     streamType: "hls",
     subtitleMode: "hard",
     headers: MEDIA_HEADERS,
@@ -496,7 +497,7 @@ export default {
     const candidates = rawStreams.filter((entry) => entry && !entry.is_offline && entry.url);
     if (candidates.length === 0) {
       throw new Error(
-        "Episódio offline ou sem streams ativos na AnimeFire no momento. Tente outra fonte.",
+        "EpisÃ³dio offline ou sem streams ativos na AnimeFire no momento. Tente outra fonte.",
       );
     }
 
@@ -521,7 +522,7 @@ export default {
     if (chosen.length === 0) {
       const statusDetail = deadStatuses.length > 0 ? ` (HTTP ${deadStatuses[0]})` : "";
       throw new Error(
-        `Este episódio está indisponível no servidor de vídeo da AnimeFire${statusDetail}. Tente outra fonte ou outro episódio.`,
+        `Este episÃ³dio estÃ¡ indisponÃ­vel no servidor de vÃ­deo da AnimeFire${statusDetail}. Tente outra fonte ou outro episÃ³dio.`,
       );
     }
 
