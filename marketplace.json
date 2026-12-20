@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Waluna Extensions",
-  "updatedAt": "2026-12-20T04:01:23.100Z",
+  "updatedAt": "2026-12-20T04:01:41.088Z",
   "items": [
     {
       "id": "cr_avatars",
@@ -140,7 +140,7 @@
         {
           "path": "assets/cursors/classic/Install.inf",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/Install.inf",
-          "sha256": "013f2bb8f09d9861d7bb89ab3aae373af5157fa3f33ef544256068802d6b7fcb"
+          "sha256": "b52eff4577c2e1c0136807aff468453d81050e762a57e0e0131347d5ef69dff0"
         },
         {
           "path": "assets/cursors/classic/png/01_normal.png",
@@ -270,7 +270,7 @@
         {
           "path": "assets/cursors/cyber/Install.inf",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/Install.inf",
-          "sha256": "4f5a1259b2c332f119d66e707874a1eee0ac3a791ef98020a7ce122bc31c32d4"
+          "sha256": "86e891aaa97da8d24e3f843082f6a0b962a6b6e42d7bbc46b391fe601dbc602d"
         },
         {
           "path": "assets/cursors/cyber/png/01_normal.png",
@@ -430,7 +430,7 @@
         {
           "path": "assets/cursors/mini lains/readme.txt",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/readme.txt",
-          "sha256": "9f6e49196246dbc6f626f02fa136ba1d6bbfc97c0912b94749131ff68837da42"
+          "sha256": "b528ce482eccd7e0db8cfe17565de155a4c5962f590765f447ecea944b8200f5"
         },
         {
           "path": "assets/cursors/mini lains/text select.ani",
@@ -535,7 +535,7 @@
         {
           "path": "assets/cursors/refined/Install.inf",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/Install.inf",
-          "sha256": "34e3b944870d3554ef4331ce9bbacaac2142f03311d16619d7508a5912cc8922"
+          "sha256": "67f6b586ace7316261917860e4c4e948e38a1c09ed71174c2d0e23d6e846eea0"
         },
         {
           "path": "assets/cursors/refined/png/01_normal.png",
