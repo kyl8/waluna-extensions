@@ -339,12 +339,25 @@ function parseDetailsHtml(html, anime) {
 
   const episodes = [];
   const seenUrls = new Set();
+  const seenSeasonEpisodes = new Set();
   const ulRe = /<ul\b[^>]*class=["'][^"']*\bepisodios\b[^"']*["'][^>]*>([\s\S]*?)<\/ul>/gi;
   const epNumRe = /(?:epis[oó]dio|episode|ep)[\s-]*(\d+(?:\.\d+)?)/i;
   const plainNumRe = /\d+(?:\.\d+)?/;
 
+  const canonicalUrlKey = (rawUrl) => {
+    try {
+      const u = new URL(rawUrl);
+      u.hash = "";
+      return `${u.origin}${u.pathname.replace(/\/+$/, "")}${u.search}`.toLowerCase();
+    } catch {
+      return String(rawUrl || "").trim().replace(/\/+$/, "").toLowerCase();
+    }
+  };
+
+  let ulIndex = 0;
   let ulMatch;
   while ((ulMatch = ulRe.exec(html)) !== null) {
+    ulIndex += 1;
     const prefix = html.slice(Math.max(0, ulMatch.index - 600), ulMatch.index);
     const seMatches = [...prefix.matchAll(/<span\b[^>]*class=["'][^"']*\bse-t\b[^"']*["'][^>]*>([\s\S]*?)<\/span>/gi)];
     let season = 0;
@@ -352,6 +365,14 @@ function parseDetailsHtml(html, anime) {
       const parsedSeason = Number.parseInt(stripTags(seMatches[seMatches.length - 1][1]), 10);
       if (Number.isInteger(parsedSeason) && parsedSeason > 0) season = parsedSeason;
     }
+    if (season <= 0) {
+      const titleMatches = [...prefix.matchAll(/(?:temporada|season)\s*(\d+)/gi)];
+      if (titleMatches.length > 0) {
+        const parsedSeason = Number.parseInt(titleMatches[titleMatches.length - 1][1], 10);
+        if (Number.isInteger(parsedSeason) && parsedSeason > 0) season = parsedSeason;
+      }
+    }
+    if (season <= 0) season = ulIndex;
 
     const liRe = /<li\b[^>]*>([\s\S]*?)<\/li>/gi;
     let liMatch;
@@ -363,8 +384,9 @@ function parseDetailsHtml(html, anime) {
       if (!epLinkMatch) continue;
 
       const href = absoluteUrl(baseUrl, getAttr(epLinkMatch[1], "href"));
-      if (!href || seenUrls.has(href)) continue;
-      seenUrls.add(href);
+      if (!href) continue;
+      const urlKey = canonicalUrlKey(href);
+      if (seenUrls.has(urlKey)) continue;
 
       const epTitle = stripTags(epLinkMatch[2]);
       const numMatch = /class=["'][^"']*\bnumerando\b[^"']*["'][^>]*>([\s\S]*?)<\/[^>]+>/i.exec(liHtml);
@@ -384,17 +406,23 @@ function parseDetailsHtml(html, anime) {
         }
       }
 
+      const safeNum = Number.isFinite(num) ? num : 0;
+      const epSeasonKey = `${season}:${safeNum}`;
+      if (safeNum > 0 && seenSeasonEpisodes.has(epSeasonKey)) continue;
+      seenUrls.add(urlKey);
+      if (safeNum > 0) seenSeasonEpisodes.add(epSeasonKey);
+
       episodes.push({
         id: href,
-        number: Number.isFinite(num) ? num : 0,
+        number: safeNum,
         season: season > 0 ? season : undefined,
-        title: epTitle || (num > 0 ? `Episódio ${num}` : "Episódio"),
+        title: epTitle || (safeNum > 0 ? `Episódio ${safeNum}` : "Episódio"),
         url: href,
         raw: {
           id: href,
           animeId: anime.id || baseUrl,
           season: season > 0 ? season : undefined,
-          number: Number.isFinite(num) ? num : 0,
+          number: safeNum,
         },
       });
     }
@@ -812,7 +840,7 @@ async function resolveAnimeUrl(input) {
 export default {
   id: "onlinecc",
   name: "AnimesOnlineCC",
-  version: "1.0.0",
+  version: "1.0.1",
   hasImages: true,
 
   async search(query, context = {}) {

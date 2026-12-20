@@ -1,7 +1,7 @@
 {
     "id":  "sushi",
     "name":  "Sushi Animes",
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "file":  "./sushi.js",
     "description":  "Sushi Animes source with AJAX embed extraction and embedded player fallback",
     "sourceType":  "anime",

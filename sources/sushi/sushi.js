@@ -288,6 +288,7 @@ function parseDetailsHtml(html, anime) {
 
   const episodes = [];
   const seen = new Set();
+  const seenSeasonEpisodes = new Set();
   const epCardRe = /<a\b([^>]*class=["'][^"']*\bepx-card\b[^"']*["'][^>]*)>([\s\S]*?)<\/a>/gi;
   let epMatch;
   while ((epMatch = epCardRe.exec(html)) !== null) {
@@ -302,44 +303,60 @@ function parseDetailsHtml(html, anime) {
     }
     const pathMatch = EPISODE_PATH_RE.exec(parsedUrl.pathname);
     if (!pathMatch) continue;
-    const epId = parsedUrl.pathname;
+    const epId = parsedUrl.pathname.replace(/\/+$/, "");
     if (seen.has(epId)) continue;
-    seen.add(epId);
 
+    const pathSeason = Number.parseInt(pathMatch[1], 10);
     const number = Number.parseFloat(pathMatch[2]);
+    let season = Number.isInteger(pathSeason) && pathSeason > 0 ? pathSeason : 0;
+    if (season <= 0) {
+      const beforeHtml = html.slice(Math.max(0, epMatch.index - 4000), epMatch.index);
+      const paneMatches = [
+        ...beforeHtml.matchAll(/class=["'][^"']*\btab-pane\b[^"']*["'][^>]*\bid=["']([^"']+)["']/gi),
+        ...beforeHtml.matchAll(/\bid=["']([^"']+)["'][^>]*class=["'][^"']*\btab-pane\b[^"']*["']/gi),
+      ];
+      if (paneMatches.length > 0) {
+        const paneId = paneMatches[paneMatches.length - 1][1];
+        season = paneSeasonMap.get(paneId) || 0;
+      }
+    }
+
+    const safeNum = Number.isFinite(number) ? number : 0;
+    const epSeasonKey = `${season}:${safeNum}`;
+    if (safeNum > 0 && seenSeasonEpisodes.has(epSeasonKey)) continue;
+    seen.add(epId);
+    if (safeNum > 0) seenSeasonEpisodes.add(epSeasonKey);
+
     let epTitle = "";
-    const titleNode = /class=["'][^"']*\b(?:epx-title|episode-title|title)\b[^"']*["'][^>]*>/i.exec(
+    const descMatch = /class=["'][^"']*\bepx-desc\b[^"']*["'][^>]*>([\s\S]*?)<\/[^>]+>/i.exec(
       epMatch[2],
     );
-    if (titleNode) {
-      epTitle = getAttr(titleNode[0], "title");
+    if (descMatch) {
+      epTitle = stripTags(descMatch[1]);
+    }
+    if (!epTitle) {
+      const titleNode = /class=["'][^"']*\b(?:epx-title|episode-title|title)\b[^"']*["'][^>]*>/i.exec(
+        epMatch[2],
+      );
+      if (titleNode) {
+        epTitle = getAttr(titleNode[0], "title");
+      }
     }
     if (!epTitle) {
       epTitle = stripTags(epMatch[2]).replace(EPISODE_LABEL_CLEAN_RE, "").trim();
     }
 
-    let season = 0;
-    const beforeHtml = html.slice(Math.max(0, epMatch.index - 4000), epMatch.index);
-    const paneMatches = [
-      ...beforeHtml.matchAll(/class=["'][^"']*\btab-pane\b[^"']*["'][^>]*\bid=["']([^"']+)["']/gi),
-      ...beforeHtml.matchAll(/\bid=["']([^"']+)["'][^>]*class=["'][^"']*\btab-pane\b[^"']*["']/gi),
-    ];
-    if (paneMatches.length > 0) {
-      const paneId = paneMatches[paneMatches.length - 1][1];
-      season = paneSeasonMap.get(paneId) || 0;
-    }
-
     episodes.push({
       id: epId,
-      number: Number.isFinite(number) ? number : 0,
+      number: safeNum,
       season: season > 0 ? season : undefined,
-      title: epTitle || (Number.isFinite(number) ? `Episódio ${number}` : "Episódio"),
+      title: epTitle || (safeNum > 0 ? `Episódio ${safeNum}` : "Episódio"),
       url: href,
       raw: {
         id: epId,
         animeId: anime.id || animeUrl,
         season: season > 0 ? season : undefined,
-        number: Number.isFinite(number) ? number : 0,
+        number: safeNum,
         audio: defaultAudio,
       },
     });
@@ -446,7 +463,7 @@ async function resolveAnimeUrl(input) {
 export default {
   id: "sushi",
   name: "Sushi Animes",
-  version: "1.0.0",
+  version: "1.0.1",
   hasImages: true,
 
   async search(query, context = {}) {
