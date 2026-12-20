@@ -66,6 +66,19 @@
 ---@field height? integer
 ---@field payload? table
 
+---@class WalunaToastOptions
+---@field title? string
+---@field message string Supports inline formatting: `**bold**`, `*italic*`, `` `code` ``, `{emerald:text}`, `{red:text}`, `{amber:text}`, `{sky:text}`, `{violet:text}`, `{pink:text}`, `{muted:text}`
+---@field kind? "info"|"success"|"warning"|"error"|"update"|"release"
+---@field priority? "low"|"normal"|"high"|"critical" Higher priority uses larger cards, stronger entrance motion, and longer duration
+---@field durationMs? integer
+---@field duration_ms? integer
+---@field route? string Safe internal route to redirect on click (e.g. `"/marketplace"`, `"/library"`, `"/info/5114"`, `"/settings"`)
+---@field actionLabel? string
+---@field action_label? string
+---@field persist? boolean Keep in the top-bar Notification Center (defaults to `true` for `waluna.ui.notify`, `high`/`critical`, or when `route` is set)
+---@field dedupeKey? string
+
 ---@class WalunaModalOptions
 ---@field id? string
 ---@field title string
@@ -194,6 +207,21 @@ function waluna.schedule.every(opts) end
 function waluna.schedule.cron(opts) end
 
 waluna.ui = {}
+--- Shows a Waluna toast notification. Requires `ui:toast`.
+---@param opts WalunaToastOptions
+---@return { id: integer, createdAt: integer }
+function waluna.ui.toast(opts) end
+--- Shows a persistent notification in both the live toast and the top-bar bell center. Requires `ui:toast`.
+---@param opts WalunaToastOptions
+---@return { id: integer, createdAt: integer }
+function waluna.ui.notify(opts) end
+--- Clears the top-bar Notification Center. Requires `ui:toast`.
+---@return boolean
+function waluna.ui.clear_notifications() end
+--- Redirects the Waluna UI to an internal page (e.g. `"/marketplace"`, `"/info/5114"`). Requires `navigation:control`.
+---@param route string|{ route: string, search?: table }
+---@return { id: integer, route: string }
+function waluna.ui.navigate(route) end
 ---@param opts WalunaUiSlotOptions
 ---@return string handle_id
 function waluna.ui.add_button(opts) end
