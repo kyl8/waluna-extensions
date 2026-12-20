@@ -1,0 +1,31 @@
+{
+  "id": "cr_avatars",
+  "name": "CR Avatars",
+  "version": "1.0.0",
+  "minWalunaVersion": "0.1.10",
+  "entry": "plugin.lua",
+  "description": "Adiciona o pacote de avatars estilo Crunchyroll ao seletor de perfis do Waluna.",
+  "author": "Waluna",
+  "enabled": true,
+  "media": "both",
+  "languages": ["pt-BR", "en"],
+  "nsfw": false,
+  "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/cr_avatars.jpg",
+  "platforms": ["desktop"],
+  "allow": {
+    "domains": ["static.crunchyroll.com", "*.crunchyroll.com"],
+    "readPaths": [],
+    "writePaths": []
+  },
+  "unsafeFlags": [],
+  "permissions": [
+    "log:write",
+    "profiles:avatars",
+    "schedule:read",
+    "schedule:write",
+    "assets:read",
+    "assets:write",
+    "http:request"
+  ],
+  "hooks": ["on_app_start", "on_cr_avatars_refresh"]
+}

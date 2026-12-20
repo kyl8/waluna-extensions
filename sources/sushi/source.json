@@ -1,0 +1,38 @@
+﻿{
+    "id":  "sushi",
+    "name":  "Sushi Animes",
+    "version":  "1.0.0",
+    "file":  "./sushi.js",
+    "description":  "Sushi Animes source with AJAX embed extraction and embedded player fallback",
+    "sourceType":  "anime",
+    "contentType":  "direct_streaming",
+    "enabled":  true,
+    "priority":  28,
+    "hasImages":  true,
+    "hasAuth":  false,
+    "auth":  {
+                 "type":  "none"
+             },
+    "matching":  {
+                     "requiresManualSelection":  true,
+                     "candidateIdFields":  [
+                                               "url",
+                                               "href",
+                                               "id"
+                                           ]
+                 },
+    "iconUrl":  "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/sushi.jpg",
+    "country":  "BR",
+    "language":  [
+                     "pt-BR"
+                 ],
+    "timeoutMs":  25000,
+    "minWalunaVersion":  "0.1.10",
+    "platforms":  [
+                      "desktop",
+                      "mobile"
+                  ],
+    "nsfw":  false,
+    "media":  "both",
+    "author":  "Waluna"
+}

@@ -1,0 +1,42 @@
+﻿{
+    "id":  "animezey",
+    "name":  "AnimeZeY",
+    "version":  "1.0.0",
+    "file":  "./animezey.js",
+    "description":  "Animezey cloud with direct access to files.",
+    "sourceType":  "anime",
+    "contentType":  "direct_streaming",
+    "enabled":  true,
+    "priority":  20,
+    "hasImages":  false,
+    "hasAuth":  false,
+    "auth":  {
+                 "type":  "none"
+             },
+    "matching":  {
+                     "requiresManualSelection":  true,
+                     "candidateIdFields":  [
+                                               "path",
+                                               "url",
+                                               "href",
+                                               "id"
+                                           ],
+                     "candidateRequirements":  {
+                                                   "isDirectory":  true
+                                               }
+                 },
+    "iconUrl":  "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/animezey.jpg",
+    "country":  "BR",
+    "language":  [
+                     "pt-BR"
+                 ],
+    "timeoutMs":  45000,
+    "minWalunaVersion":  "0.1.10",
+    "platforms":  [
+                      "desktop",
+                      "mobile"
+                  ],
+    "nsfw":  false,
+    "media":  "both",
+    "author":  "Waluna"
+}

@@ -1,0 +1,38 @@
+﻿{
+    "id":  "animesfhd",
+    "name":  "AnimesFHD",
+    "version":  "1.0.0",
+    "file":  "./animesfhd.js",
+    "description":  "AnimesFHD REST API source with multi-season/audio resolution and HLS/MP4 streaming",
+    "sourceType":  "anime",
+    "contentType":  "direct_streaming",
+    "enabled":  true,
+    "priority":  22,
+    "hasImages":  true,
+    "hasAuth":  false,
+    "auth":  {
+                 "type":  "none"
+             },
+    "matching":  {
+                     "requiresManualSelection":  true,
+                     "candidateIdFields":  [
+                                               "id",
+                                               "url",
+                                               "href"
+                                           ]
+                 },
+    "iconUrl":  "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/animesfhd.jpg",
+    "country":  "BR",
+    "language":  [
+                     "pt-BR"
+                 ],
+    "timeoutMs":  25000,
+    "minWalunaVersion":  "0.1.10",
+    "platforms":  [
+                      "desktop",
+                      "mobile"
+                  ],
+    "nsfw":  false,
+    "media":  "both",
+    "author":  "Waluna"
+}

@@ -1,0 +1,42 @@
+﻿{
+    "id":  "animefire",
+    "name":  "AnimeFire",
+    "version":  "2.0.0",
+    "file":  "./animefire.js",
+    "description":  "AnimeFire API source with proxied HLS playlist streaming",
+    "sourceType":  "anime",
+    "contentType":  "direct_streaming",
+    "enabled":  true,
+    "priority":  20,
+    "hasImages":  true,
+    "hasAuth":  false,
+    "auth":  {
+                 "type":  "none"
+             },
+    "matching":  {
+                     "requiresManualSelection":  true,
+                     "candidateIdFields":  [
+                                               "id",
+                                               "url",
+                                               "href",
+                                               "path"
+                                           ],
+                     "candidateRequirements":  {
+                                                   "idPattern":  "^https?:\\/\\/(?:www\\.)?animefire\\.(?:one|io|plus)\\/(?:anime|animes)\\/[A-Za-z0-9_-]+(?:-todos-os-episodios)?\\/?$|^[A-Za-z0-9_-]{6,32}$"
+                                               }
+                 },
+    "iconUrl":  "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/animefire.jpg",
+    "country":  "BR",
+    "language":  [
+                     "pt-BR"
+                 ],
+    "timeoutMs":  20000,
+    "minWalunaVersion":  "0.1.10",
+    "platforms":  [
+                      "desktop",
+                      "mobile"
+                  ],
+    "nsfw":  false,
+    "media":  "both",
+    "author":  "Waluna"
+}

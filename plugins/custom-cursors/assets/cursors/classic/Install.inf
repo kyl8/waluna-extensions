@@ -1,0 +1,59 @@
+; Classic Navi
+; Right-click this file and select "Install" (Instalar) on Windows.
+
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavailable%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%"
+
+[SourceDisksNames]
+1 = "Lain v1 (Classic Navi)"
+
+[SourceDisksFiles]
+01_normal.cur = 1
+02_working.cur = 1
+03_link_eye.cur = 1
+04_alternate.cur = 1
+05_terminal_up.cur = 1
+06_precision.cur = 1
+07_eye_horizontal.cur = 1
+08_busy_swirl.cur = 1
+09_red_block_extra.cur = 1
+
+[Scheme.Cur]
+01_normal.cur
+02_working.cur
+03_link_eye.cur
+04_alternate.cur
+05_terminal_up.cur
+06_precision.cur
+07_eye_horizontal.cur
+08_busy_swirl.cur
+09_red_block_extra.cur
+
+[Strings]
+CUR_DIR     = "Cursors\Lain_v1_Classic"
+SCHEME_NAME = "Lain v1 (Classic Navi)"
+pointer      = "01_normal.cur"
+help         = "04_alternate.cur"
+work         = "02_working.cur"
+busy         = "08_busy_swirl.cur"
+cross        = "06_precision.cur"
+text         = "06_precision.cur"
+hand         = "01_normal.cur"
+unavailable  = "09_red_block_extra.cur"
+vert         = "05_terminal_up.cur"
+horz         = "07_eye_horizontal.cur"
+dgn1         = "08_busy_swirl.cur"
+dgn2         = "08_busy_swirl.cur"
+move         = "06_precision.cur"
+alternate    = "05_terminal_up.cur"
+link         = "03_link_eye.cur"

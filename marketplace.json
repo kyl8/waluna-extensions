@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 1,
+  "name": "Waluna Extensions",
+  "updatedAt": "2026-12-20T03:06:06.340Z",
+  "items": [
+    {
+      "id": "cr_avatars",
+      "kind": "plugin",
+      "name": "CR Avatars",
+      "version": "1.0.0",
+      "minWalunaVersion": "0.1.10",
+      "platforms": [
+        "desktop"
+      ],
+      "media": "both",
+      "languages": [
+        "pt-BR",
+        "en"
+      ],
+      "nsfw": false,
+      "description": "Adiciona o pacote de avatars estilo Crunchyroll ao seletor de perfis do Waluna.",
+      "author": "Waluna",
+      "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/cr_avatars.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/cr_avatars/plugin.json",
+      "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/cr_avatars/plugin.lua",
+      "sha256": "c71c54323887c3ba01a2cb53cfd6e9936b6ca89e7e91c98ddcc91fbcf7e0a3d8",
+      "permissions": [
+        "log:write",
+        "profiles:avatars",
+        "schedule:read",
+        "schedule:write",
+        "assets:read",
+        "assets:write",
+        "http:request"
+      ],
+      "allow": {
+        "domains": [
+          "static.crunchyroll.com",
+          "*.crunchyroll.com"
+        ],
+        "readPaths": [],
+        "writePaths": []
+      },
+      "unsafeFlags": [],
+      "files": [
+        {
+          "path": "original-avatar.json",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/cr_avatars/original-avatar.json",
+          "sha256": "bc7d434268787ce89e7d851dff483a3b1c7c5f0d6112610982d05101aec939d5"
+        },
+        {
+          "path": "source-config.example.json",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/cr_avatars/source-config.example.json",
+          "sha256": "c48712affd2d1665d502892fdc39409fd5e97ea001d9a985b51a7ad8c3f78079"
+        }
+      ]
+    },
+    {
+      "id": "custom-cursors",
+      "kind": "plugin",
+      "name": "Custom Cursors",
+      "version": "1.0.0",
+      "minWalunaVersion": "0.1.10",
+      "platforms": [
+        "desktop"
+      ],
+      "media": "both",
+      "languages": [
+        "pt-BR",
+        "en"
+      ],
+      "nsfw": false,
+      "description": "Aplica cursores personalizados (.inf e inf.json) com preview visual exclusivamente dentro do Waluna.",
+      "author": "Waluna",
+      "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/custom-cursors.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/plugin.json",
+      "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/plugin.lua",
+      "sha256": "1f589103f79c1b645db078e8decb68b62049c2bd1deb904a3814e00901df8f64",
+      "permissions": [
+        "log:write",
+        "assets:read",
+        "assets:write",
+        "ui:cursor",
+        "ui:settings",
+        "ui:style",
+        "ui:toast"
+      ],
+      "allow": {
+        "domains": [],
+        "readPaths": [],
+        "writePaths": []
+      },
+      "unsafeFlags": [],
+      "files": [
+        {
+          "path": "assets/cursors/classic/01_normal.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/01_normal.cur",
+          "sha256": "57f97d06caac75f18df98186447bac486439d1a6bde8b6cf81b1ea58ab43eb43"
+        },
+        {
+          "path": "assets/cursors/classic/02_working.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/02_working.cur",
+          "sha256": "de1e7b43b32942128f383ea3793f20f870d8788c0c1408450a68a268db084e1a"
+        },
+        {
+          "path": "assets/cursors/classic/03_link_eye.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/03_link_eye.cur",
+          "sha256": "ecbd6168c13f61c9a8d8fa8d14749aacc6509cbfbf2231aa97097173bba8b946"
+        },
+        {
+          "path": "assets/cursors/classic/04_alternate.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/04_alternate.cur",
+          "sha256": "1e9371f2157ef20d80fca6ed7d73fe61504c856fb56d739cb1347207c837f5bc"
+        },
+        {
+          "path": "assets/cursors/classic/05_terminal_up.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/05_terminal_up.cur",
+          "sha256": "014d17a42d7faa632e5ab770a2ac8c45d3fa4f5946f5c1e921ade41e256b84f2"
+        },
+        {
+          "path": "assets/cursors/classic/06_precision.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/06_precision.cur",
+          "sha256": "309dc7ec6174517df64e2e5a9e1aa4da5f9dd14b20d7baf4c0d557d6c49711d9"
+        },
+        {
+          "path": "assets/cursors/classic/07_eye_horizontal.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/07_eye_horizontal.cur",
+          "sha256": "ef22ce2473ed7d43eb8ac99561b26ee668b097aceb33483435fff56fbb1ee7b3"
+        },
+        {
+          "path": "assets/cursors/classic/08_busy_swirl.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/08_busy_swirl.cur",
+          "sha256": "55048ea4bd2dee465809e1755302907326d7c0c38ca8b7c62cd7988be80694cf"
+        },
+        {
+          "path": "assets/cursors/classic/09_red_block_extra.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/09_red_block_extra.cur",
+          "sha256": "8046f2cb0c234e1dceaf427a4e8335f9165642cfac77f1cd7e1abe624cefd881"
+        },
+        {
+          "path": "assets/cursors/classic/Install.inf",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/Install.inf",
+          "sha256": "013f2bb8f09d9861d7bb89ab3aae373af5157fa3f33ef544256068802d6b7fcb"
+        },
+        {
+          "path": "assets/cursors/classic/png/01_normal.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/png/01_normal.png",
+          "sha256": "e46354239c35f05d964fc06605d06fc29b769a6367913233208cb488316b0adc"
+        },
+        {
+          "path": "assets/cursors/classic/png/02_working.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/png/02_working.png",
+          "sha256": "80699cf5abf97288c37c7266ae49d6b0f6191ebc91ae472086cbe05449c798d5"
+        },
+        {
+          "path": "assets/cursors/classic/png/03_link_eye.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/png/03_link_eye.png",
+          "sha256": "f7e1e2254e0d1c60aa1850cd917474af7c08747bbf1911df7cd3b1d10d927614"
+        },
+        {
+          "path": "assets/cursors/classic/png/04_alternate.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/png/04_alternate.png",
+          "sha256": "1f9acd586535180d4cbebc7a13019fcd1da822f750426f102dd916c2ef9460ed"
+        },
+        {
+          "path": "assets/cursors/classic/png/05_terminal_up.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/png/05_terminal_up.png",
+          "sha256": "df2ebac040191f27dbce4580e366984edd6d3e3d80e9bd854f0cbf6ed16d869b"
+        },
+        {
+          "path": "assets/cursors/classic/png/06_precision.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/png/06_precision.png",
+          "sha256": "087094a2004adb91c058159e303966bc4804e048c5f81118f0e0bd7120c0d30b"
+        },
+        {
+          "path": "assets/cursors/classic/png/07_eye_horizontal.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/png/07_eye_horizontal.png",
+          "sha256": "c813c9eb5ce78b24e08a21414a525394dc7831786dce2164b3cb3929921ab195"
+        },
+        {
+          "path": "assets/cursors/classic/png/08_busy_swirl.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/png/08_busy_swirl.png",
+          "sha256": "b0048bcb4e725004bea8239c6b97508560b1c9c364a0f19ac86ad7306b651f35"
+        },
+        {
+          "path": "assets/cursors/classic/png/09_red_block_extra.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/png/09_red_block_extra.png",
+          "sha256": "cc9e9bbdf5e6ed2049dc76b024b7a0fb2bef3a236857db34c2ea282fbe60ba4e"
+        },
+        {
+          "path": "assets/cursors/cyber/01_normal.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/01_normal.cur",
+          "sha256": "be5c861306a58216404c7b3c5b435aa8944912960cf4815ac30d26aef3705f00"
+        },
+        {
+          "path": "assets/cursors/cyber/02_help.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/02_help.cur",
+          "sha256": "53bf84f77a1d91d5d1ca21831d44404566a77aeb8200deb2286f5441e693cc6c"
+        },
+        {
+          "path": "assets/cursors/cyber/03_working.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/03_working.cur",
+          "sha256": "da73ba658fc13fc21a00b083ba40b361eace1faf8e1eb1adebdfcf88f7c240ce"
+        },
+        {
+          "path": "assets/cursors/cyber/04_busy.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/04_busy.cur",
+          "sha256": "f3a25d0f219ab8406b351aaf1caea840ff826cf4edda84820eaba83565b6a50a"
+        },
+        {
+          "path": "assets/cursors/cyber/05_precision.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/05_precision.cur",
+          "sha256": "b42f9b9a77ebf660fcce1efeff3fa5b15d68bc5bf73ed8f2f68952d370ca7f30"
+        },
+        {
+          "path": "assets/cursors/cyber/06_text.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/06_text.cur",
+          "sha256": "89efb5e361696e4aa4576ca4db7c728472d5cbada55f0b8c0495bed109346cd2"
+        },
+        {
+          "path": "assets/cursors/cyber/07_handwriting.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/07_handwriting.cur",
+          "sha256": "b564cad33dff1e58c3df5a6d060b8a2dab045725dd57b62fe95851e94a2a6c7e"
+        },
+        {
+          "path": "assets/cursors/cyber/08_unavailable.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/08_unavailable.cur",
+          "sha256": "4fbe7f974d3d6abe254fad847c643404e5b4606b06b4e0e1ee7276fdb5c08cb6"
+        },
+        {
+          "path": "assets/cursors/cyber/09_vertical.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/09_vertical.cur",
+          "sha256": "d23f326fc1ac99a8167335fedfc11bd7987beff1c49e6433e67b18adfaad6394"
+        },
+        {
+          "path": "assets/cursors/cyber/10_horizontal.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/10_horizontal.cur",
+          "sha256": "8ac5323b750952b733b944a365ed49c72c2b6806b8782679f213e31c0322d444"
+        },
+        {
+          "path": "assets/cursors/cyber/11_diagonal1.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/11_diagonal1.cur",
+          "sha256": "fd5c00de1e5da84ab51d0e241f11c625cbc7f01bfbbe636e6ff7abec0b4c0062"
+        },
+        {
+          "path": "assets/cursors/cyber/12_diagonal2.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/12_diagonal2.cur",
+          "sha256": "d3c607378a9aa03355ca79931c76c089097d1a6503518eb2abdd38af24fb732b"
+        },
+        {
+          "path": "assets/cursors/cyber/13_move.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/13_move.cur",
+          "sha256": "8141e8a9fc2ac141ed6cd2b81389119f3495cd93533fa346bd083f8fdae4b91b"
+        },
+        {
+          "path": "assets/cursors/cyber/14_alternate.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/14_alternate.cur",
+          "sha256": "57324c56e3293d9460afa5ed5a681b8069aba18e16c4ef13d871c34e076bdb19"
+        },
+        {
+          "path": "assets/cursors/cyber/15_link.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/15_link.cur",
+          "sha256": "b69e10cefcb9cc7bae79f77d198267c57eaa3dc0f8f966d7c692b55c2aafefcc"
+        },
+        {
+          "path": "assets/cursors/cyber/16_location_eye.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/16_location_eye.cur",
+          "sha256": "d56b1396950c13e3a06572337683022d74a0205d913c778aabdfe6d047f4b2e8"
+        },
+        {
+          "path": "assets/cursors/cyber/Install.inf",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/Install.inf",
+          "sha256": "4f5a1259b2c332f119d66e707874a1eee0ac3a791ef98020a7ce122bc31c32d4"
+        },
+        {
+          "path": "assets/cursors/cyber/png/01_normal.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/01_normal.png",
+          "sha256": "1c40a1b97145f813721d92abe24d89f6cc1d42483657a6de9a53572fb84cfc2a"
+        },
+        {
+          "path": "assets/cursors/cyber/png/02_help.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/02_help.png",
+          "sha256": "96ccd0226fa0255d08b2bd8d73a0084f653b226bb6cedc2905ac0d61fdc835d7"
+        },
+        {
+          "path": "assets/cursors/cyber/png/03_working.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/03_working.png",
+          "sha256": "f9235b203a986332e7d263f957e6d8c32ca3bd2efe0ab7aa45cfac75cf86d5f0"
+        },
+        {
+          "path": "assets/cursors/cyber/png/04_busy.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/04_busy.png",
+          "sha256": "cde3fde1c9e49b9e24d1d2e4597096f620d088ce2ab170c838bd5eb806ed4efe"
+        },
+        {
+          "path": "assets/cursors/cyber/png/05_precision.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/05_precision.png",
+          "sha256": "61c30bddf9ee36b0a0d65d27321ac5efff88c7bb5bbb20d56d18bfb4d6fdddb9"
+        },
+        {
+          "path": "assets/cursors/cyber/png/06_text.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/06_text.png",
+          "sha256": "17953fd4a6ed1cc2ac7ec2851f7636efb625a6ab8365c0cafafddd83066b62cc"
+        },
+        {
+          "path": "assets/cursors/cyber/png/07_handwriting.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/07_handwriting.png",
+          "sha256": "dc96474cea0641cc8da3807b26b1c2ebe617c2538bf181513a6d7830120604b3"
+        },
+        {
+          "path": "assets/cursors/cyber/png/08_unavailable.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/08_unavailable.png",
+          "sha256": "4735f47c1d376f09a3a32ec952f3fe7597de192a9ee1f87403f457dc9be96528"
+        },
+        {
+          "path": "assets/cursors/cyber/png/09_vertical.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/09_vertical.png",
+          "sha256": "4fec6ccaad94b88a206e5ab41d91d52a6bcea7fc7540e881de8bf858451e4519"
+        },
+        {
+          "path": "assets/cursors/cyber/png/10_horizontal.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/10_horizontal.png",
+          "sha256": "e6ff86de41fe981b27d4b5a20ab6aa81150f5eeb675f8ac2fd978264a99ba2a1"
+        },
+        {
+          "path": "assets/cursors/cyber/png/11_diagonal1.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/11_diagonal1.png",
+          "sha256": "a2d933e6867e2de3413e530891a515e58c6bdc2732cb32b7c63cc9cc3967e98c"
+        },
+        {
+          "path": "assets/cursors/cyber/png/12_diagonal2.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/12_diagonal2.png",
+          "sha256": "6b04ed011734a69a2772059dba0da1d5ac543fad53777609e24dd3e351c208b8"
+        },
+        {
+          "path": "assets/cursors/cyber/png/13_move.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/13_move.png",
+          "sha256": "71078874704124af3a0ec4d8a0ada7a697072065536c50ef2f8d311b037eaa72"
+        },
+        {
+          "path": "assets/cursors/cyber/png/14_alternate.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/14_alternate.png",
+          "sha256": "542ad089fcf004294bb212134d4d0f1af7cabae1fbb92c99e19024056bc2b344"
+        },
+        {
+          "path": "assets/cursors/cyber/png/15_link.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/15_link.png",
+          "sha256": "28dd9b0621fceebbdb8e129f1aeae9b6f9d4100f77db969ab78d031a33c5ffa4"
+        },
+        {
+          "path": "assets/cursors/cyber/png/16_location_eye.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/png/16_location_eye.png",
+          "sha256": "1919f7c5d723dd00a1ebb6fef55e58857c3ad38f81793559dedfe6976d504646"
+        },
+        {
+          "path": "assets/cursors/mini lains/alternate select.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/alternate%20select.ani",
+          "sha256": "56bac9dfcebc16214cda291f2b0f21330f76bd5d09656d7829c3d68267795edd"
+        },
+        {
+          "path": "assets/cursors/mini lains/busy.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/busy.ani",
+          "sha256": "d4c4036108423ccdc687d17af9f324ad8ad368794275fd3656a2aa7aab133895"
+        },
+        {
+          "path": "assets/cursors/mini lains/diagonal resize 1.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/diagonal%20resize%201.ani",
+          "sha256": "8f10af461fe42383e051acba24b7d319d8b51148c897cd85d368cb93d985598c"
+        },
+        {
+          "path": "assets/cursors/mini lains/diagonal resize 2.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/diagonal%20resize%202.ani",
+          "sha256": "6a6d451a38a6b1c055e85f981e2d5aaff3f6f8124c85103d2f8cce0f7c11b6e3"
+        },
+        {
+          "path": "assets/cursors/mini lains/handwriting.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/handwriting.ani",
+          "sha256": "20062143b74cecb00258777cd2428e885a0fa90a250d0f8bb1c1d399a6af0f0d"
+        },
+        {
+          "path": "assets/cursors/mini lains/help select.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/help%20select.ani",
+          "sha256": "591635d8c07b6f8bfe32f5a572e1a1928da35bb69a45e967bbbfdf095e725f6a"
+        },
+        {
+          "path": "assets/cursors/mini lains/horizontal resize.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/horizontal%20resize.ani",
+          "sha256": "117e339b5cd0d94a61e6baaddf9c3428906a305ebe791914b08909cad86f9f24"
+        },
+        {
+          "path": "assets/cursors/mini lains/inf.json",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/inf.json",
+          "sha256": "22bbc6d2a00fc33dd1fc10854f62ab1fdaf6f4f17f585cd73f0b1096a2717eda"
+        },
+        {
+          "path": "assets/cursors/mini lains/lain front page shop.gif",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/lain%20front%20page%20shop.gif",
+          "sha256": "b674fd5aff4a7e6146bddb640ec6cdad9751ac2ef7c91d65f8e13918d649714c"
+        },
+        {
+          "path": "assets/cursors/mini lains/link select.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/link%20select.ani",
+          "sha256": "04dc4fb7343c8c1be365c730e530059e08b01729d31fcf9895a981f5084ca30a"
+        },
+        {
+          "path": "assets/cursors/mini lains/location select.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/location%20select.ani",
+          "sha256": "c23d28c829619002bc3a2962cfe9481fc4817a40485680781751e9dc15e839c7"
+        },
+        {
+          "path": "assets/cursors/mini lains/move.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/move.ani",
+          "sha256": "c45a62339cdb67ccf9bbd60d6313d55e59e5a527aa4e114e08e3e44847b1ba54"
+        },
+        {
+          "path": "assets/cursors/mini lains/normal select.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/normal%20select.ani",
+          "sha256": "e1fb10da560a078af1755869ec6a40a7a5a3424bccc39c7b2596e928dccc164b"
+        },
+        {
+          "path": "assets/cursors/mini lains/person select.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/person%20select.ani",
+          "sha256": "5d2486aef89c0c906569f93fd943e7268df5772a98bbca56021e67ab677cba9c"
+        },
+        {
+          "path": "assets/cursors/mini lains/precision select.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/precision%20select.ani",
+          "sha256": "0414a50075682bf9bb85727a1bcfba88fbd41003334bac5f0533834570c73c45"
+        },
+        {
+          "path": "assets/cursors/mini lains/readme.txt",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/readme.txt",
+          "sha256": "9f6e49196246dbc6f626f02fa136ba1d6bbfc97c0912b94749131ff68837da42"
+        },
+        {
+          "path": "assets/cursors/mini lains/text select.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/text%20select.ani",
+          "sha256": "cd85966f1209efd235c8aa467c7ef37305431603e6b887ef6a34c2cd9c964257"
+        },
+        {
+          "path": "assets/cursors/mini lains/unavailable.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/unavailable.ani",
+          "sha256": "dcf088ff32bed0bcc8417554723c8a2b51f237e619523ab64080dd0a8d00197c"
+        },
+        {
+          "path": "assets/cursors/mini lains/vertical resize.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/vertical%20resize.ani",
+          "sha256": "c3fb1e174c9200fb82d3415fdb1e746d0ff0a625c8782bc274d2fe02604f5908"
+        },
+        {
+          "path": "assets/cursors/mini lains/working in background.ani",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/working%20in%20background.ani",
+          "sha256": "318c9eb616d63a9a34254c4366067491aecd01e42cbe2fd31eddd42fc37ec6cf"
+        },
+        {
+          "path": "assets/cursors/refined/01_normal.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/01_normal.cur",
+          "sha256": "002e335fb7110cebb4d9fb1cb7f1db89533bad5755eaafa0abd7fe48e40ec4d9"
+        },
+        {
+          "path": "assets/cursors/refined/02_help.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/02_help.cur",
+          "sha256": "6e8079d53076aff14b0c3007ed4ea8826a936c9fdc3e0b0a8952cfec4eac5671"
+        },
+        {
+          "path": "assets/cursors/refined/03_working.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/03_working.cur",
+          "sha256": "2894598b095088dcd1472e792f8e51d0c59893226722d0c5a68d4657bd11344f"
+        },
+        {
+          "path": "assets/cursors/refined/04_busy.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/04_busy.cur",
+          "sha256": "c20cc9ee4697093f900a4263ce1729c7a34360559d3b80f4e141c571dacd8968"
+        },
+        {
+          "path": "assets/cursors/refined/05_precision.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/05_precision.cur",
+          "sha256": "dae4aaa199cfbe0679cceaae81b26749520ca290e6264fd5781216a68063796b"
+        },
+        {
+          "path": "assets/cursors/refined/06_text.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/06_text.cur",
+          "sha256": "ce3a3a48bfd6012cffa979c22ac45ff457f333d8c552af5d00b2c5c8ee5bef88"
+        },
+        {
+          "path": "assets/cursors/refined/07_handwriting.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/07_handwriting.cur",
+          "sha256": "29baf05aad0b2ae750baa51cffcd52d036f66d63041ca4b893497f207d08adb1"
+        },
+        {
+          "path": "assets/cursors/refined/08_unavailable.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/08_unavailable.cur",
+          "sha256": "4216012a1d2242ef0703a4328b10f72873c2cda2e28375edc2b85d8d3618e030"
+        },
+        {
+          "path": "assets/cursors/refined/09_vertical.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/09_vertical.cur",
+          "sha256": "2a10b18582903c58ca9f0a7968f3488a8a0a24cef20d0e9b65db9de81e8023bd"
+        },
+        {
+          "path": "assets/cursors/refined/10_horizontal.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/10_horizontal.cur",
+          "sha256": "3f80ea40b4ecb6a63086f3983bd3eadc8c8f068b4500d37aba74a375d8920f73"
+        },
+        {
+          "path": "assets/cursors/refined/11_diagonal1.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/11_diagonal1.cur",
+          "sha256": "b9a065c7b8c30bf45f1a039b11e2591ecb723b5f48a6f45fb660513d2c214475"
+        },
+        {
+          "path": "assets/cursors/refined/12_diagonal2.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/12_diagonal2.cur",
+          "sha256": "818d48200ac0d93543e304c15a4899a545d97ed34378bcb7bad53bf41b8ea948"
+        },
+        {
+          "path": "assets/cursors/refined/13_move.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/13_move.cur",
+          "sha256": "028e57cd21bda2479bb3fcf18f2db72b896f3227ff07179f098eafbe9e9a8587"
+        },
+        {
+          "path": "assets/cursors/refined/14_alternate.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/14_alternate.cur",
+          "sha256": "fcd09925b6b9f5987c34b09d853483885166eef7d0346f47d2eefe6a71226fa3"
+        },
+        {
+          "path": "assets/cursors/refined/15_link.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/15_link.cur",
+          "sha256": "ca91df21b5cc2efc49b362f73db7005684ca5ee8ac9e5474c358019b81eb5b2f"
+        },
+        {
+          "path": "assets/cursors/refined/16_location_eye.cur",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/16_location_eye.cur",
+          "sha256": "e824a1b8d7cafe4c0aabafe8e929e1b7dd86205cc8463e2b428e96ef6398919c"
+        },
+        {
+          "path": "assets/cursors/refined/Install.inf",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/Install.inf",
+          "sha256": "34e3b944870d3554ef4331ce9bbacaac2142f03311d16619d7508a5912cc8922"
+        },
+        {
+          "path": "assets/cursors/refined/png/01_normal.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/01_normal.png",
+          "sha256": "4582cad7c96f5114b09bbc78913fbbce722b674630cefacd15b26604c076c0d0"
+        },
+        {
+          "path": "assets/cursors/refined/png/02_help.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/02_help.png",
+          "sha256": "74cc73322706cd4dd94467e57c45aa44777b131af01bfe4a692da4d597a12986"
+        },
+        {
+          "path": "assets/cursors/refined/png/03_working.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/03_working.png",
+          "sha256": "9b114d922325c7e667104a917176d1badf760ad382800811d0c901df2bcb6b8f"
+        },
+        {
+          "path": "assets/cursors/refined/png/04_busy.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/04_busy.png",
+          "sha256": "e3bf4d403cb3720093b16c4d6655d37cfce5dd524de1fc826caab781b1a93b73"
+        },
+        {
+          "path": "assets/cursors/refined/png/05_precision.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/05_precision.png",
+          "sha256": "5e5f5f4dfb87aa246cb29271bd8525e986e294047b72a147eac8534dc66ea077"
+        },
+        {
+          "path": "assets/cursors/refined/png/06_text.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/06_text.png",
+          "sha256": "ab46eb1ffaa44a8ce4cedb5af46ef2fc37d39c79e41d1478645b396be0eb4d17"
+        },
+        {
+          "path": "assets/cursors/refined/png/07_handwriting.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/07_handwriting.png",
+          "sha256": "cf59e64cdbe4d90a3da9130b730165ce8040a857715b06548ed0ce203548ecfb"
+        },
+        {
+          "path": "assets/cursors/refined/png/08_unavailable.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/08_unavailable.png",
+          "sha256": "5636785869bc3f06e71fa12ee38fc79eedfff210603cfeb3b25e1afd4c45e63c"
+        },
+        {
+          "path": "assets/cursors/refined/png/09_vertical.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/09_vertical.png",
+          "sha256": "773c4eb6e4356243b222e9b47ba1b08b6b172ff8892a42cb0f8941fda5a5d176"
+        },
+        {
+          "path": "assets/cursors/refined/png/10_horizontal.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/10_horizontal.png",
+          "sha256": "4b901b1dddd3b21bd6739df3e750dc293a824b5166ad6f2beca829eb9c8e7cf6"
+        },
+        {
+          "path": "assets/cursors/refined/png/11_diagonal1.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/11_diagonal1.png",
+          "sha256": "f87b619bf7da93e12ebdb8f0099875128149be9fbb5cb7a8db785ed4445e31d1"
+        },
+        {
+          "path": "assets/cursors/refined/png/12_diagonal2.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/12_diagonal2.png",
+          "sha256": "e3cf3b88e1be143a6bf59cae56a24c8bc5d8bca061703f321afc39d506bb2a64"
+        },
+        {
+          "path": "assets/cursors/refined/png/13_move.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/13_move.png",
+          "sha256": "167c0b27c1922051abb53eb8e97d3fdc9d388193a75ff1c3eb35540f1da87d7e"
+        },
+        {
+          "path": "assets/cursors/refined/png/14_alternate.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/14_alternate.png",
+          "sha256": "389bbd4cdf3073e553c08e939e942d3552be378b10b212f3a8581e801107eba3"
+        },
+        {
+          "path": "assets/cursors/refined/png/15_link.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/15_link.png",
+          "sha256": "d9394f57be3da3e5bbcd755654e107861a0a4fcc463f4e095712eae11604e354"
+        },
+        {
+          "path": "assets/cursors/refined/png/16_location_eye.png",
+          "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/png/16_location_eye.png",
+          "sha256": "73bed205f762907af3347ec660ec7379689fe3e094d23adf8d4930e05e4ea009"
+        }
+      ]
+    },
+    {
+      "id": "discord-rpc",
+      "kind": "plugin",
+      "name": "Discord Rich Presence",
+      "version": "0.5.2",
+      "minWalunaVersion": "0.1.10",
+      "platforms": [
+        "desktop"
+      ],
+      "media": "both",
+      "languages": [
+        "pt-BR",
+        "en"
+      ],
+      "nsfw": false,
+      "description": "Mostra no Discord o que voce esta assistindo ou navegando no Waluna com capa, botoes e progresso.",
+      "author": "Waluna",
+      "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/discord-rpc.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/discord-rpc/plugin.json",
+      "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/discord-rpc/plugin.lua",
+      "sha256": "c573ff2d7868637d96be1c074306aa4a13be5da9a91b3b8b1b51df7e4c36caa9",
+      "permissions": [
+        "discord:rpc",
+        "anime:read",
+        "episode:read",
+        "player:read",
+        "stream:read",
+        "page:read",
+        "storage:read",
+        "storage:write",
+        "time:read",
+        "log:write"
+      ],
+      "allow": {
+        "domains": [],
+        "readPaths": [],
+        "writePaths": []
+      },
+      "unsafeFlags": []
+    },
+    {
+      "id": "animefire",
+      "kind": "source",
+      "name": "AnimeFire",
+      "version": "2.0.0",
+      "minWalunaVersion": "0.1.10",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "media": "both",
+      "languages": [
+        "pt-BR"
+      ],
+      "nsfw": false,
+      "description": "AnimeFire API source with proxied HLS playlist streaming",
+      "author": "Waluna",
+      "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/animefire.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/animefire/source.json",
+      "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/animefire/animefire.js",
+      "sha256": "206bb315caeea8a07cef58532c96a69f35f2603e2fc394219aa56d92a83f6db3",
+      "permissions": [],
+      "allow": {
+        "domains": [],
+        "readPaths": [],
+        "writePaths": []
+      },
+      "unsafeFlags": [],
+      "sourceType": "anime"
+    },
+    {
+      "id": "animesfhd",
+      "kind": "source",
+      "name": "AnimesFHD",
+      "version": "1.0.0",
+      "minWalunaVersion": "0.1.10",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "media": "both",
+      "languages": [
+        "pt-BR"
+      ],
+      "nsfw": false,
+      "description": "AnimesFHD REST API source with multi-season/audio resolution and HLS/MP4 streaming",
+      "author": "Waluna",
+      "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/animesfhd.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/animesfhd/source.json",
+      "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/animesfhd/animesfhd.js",
+      "sha256": "14a2e66944971d12896a51559622326b27afbe9a8d334f253edc681e0232b86d",
+      "permissions": [],
+      "allow": {
+        "domains": [],
+        "readPaths": [],
+        "writePaths": []
+      },
+      "unsafeFlags": [],
+      "sourceType": "anime"
+    },
+    {
+      "id": "animezey",
+      "kind": "source",
+      "name": "AnimeZeY",
+      "version": "1.0.0",
+      "minWalunaVersion": "0.1.10",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "media": "both",
+      "languages": [
+        "pt-BR"
+      ],
+      "nsfw": false,
+      "description": "Animezey cloud with direct access to files.",
+      "author": "Waluna",
+      "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/animezey.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/animezey/source.json",
+      "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/animezey/animezey.js",
+      "sha256": "a8bec443189b29725469a60ff33e7a904c1854c8bd525d83d3c634854293e4ae",
+      "permissions": [],
+      "allow": {
+        "domains": [],
+        "readPaths": [],
+        "writePaths": []
+      },
+      "unsafeFlags": [],
+      "sourceType": "anime"
+    },
+    {
+      "id": "onlinecc",
+      "kind": "source",
+      "name": "AnimesOnlineCC",
+      "version": "1.0.0",
+      "minWalunaVersion": "0.1.10",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "media": "both",
+      "languages": [
+        "pt-BR"
+      ],
+      "nsfw": false,
+      "description": "AnimesOnlineCC HTML source with multi-audio iframe/Blogger/Anidrive extraction",
+      "author": "Waluna",
+      "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/onlinecc.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/onlinecc/source.json",
+      "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/onlinecc/onlinecc.js",
+      "sha256": "6c2f7726b45baf339dc0d909890eccbcf3191824636fcd433c7688cb24b8a40a",
+      "permissions": [],
+      "allow": {
+        "domains": [],
+        "readPaths": [],
+        "writePaths": []
+      },
+      "unsafeFlags": [],
+      "sourceType": "anime"
+    },
+    {
+      "id": "otakulogia",
+      "kind": "source",
+      "name": "Otakulogia",
+      "version": "1.0.0",
+      "minWalunaVersion": "0.1.10",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "media": "both",
+      "languages": [
+        "pt-BR"
+      ],
+      "nsfw": false,
+      "description": "Otakulogia GraphQL source with multi-audio grouping and quality selection",
+      "author": "Waluna",
+      "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/otakulogia.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/otakulogia/source.json",
+      "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/otakulogia/otakulogia.js",
+      "sha256": "6d6fe4cba8204266d5a397292866ffc1bf4ef92c28d24e048b4780578f634931",
+      "permissions": [],
+      "allow": {
+        "domains": [],
+        "readPaths": [],
+        "writePaths": []
+      },
+      "unsafeFlags": [],
+      "sourceType": "anime"
+    },
+    {
+      "id": "sushi",
+      "kind": "source",
+      "name": "Sushi Animes",
+      "version": "1.0.0",
+      "minWalunaVersion": "0.1.10",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "media": "both",
+      "languages": [
+        "pt-BR"
+      ],
+      "nsfw": false,
+      "description": "Sushi Animes source with AJAX embed extraction and embedded player fallback",
+      "author": "Waluna",
+      "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/sushi.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/sushi/source.json",
+      "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/sushi/sushi.js",
+      "sha256": "39a62aa086845229cfffa9becb27519f84800537162561d3167c82a2db4e995f",
+      "permissions": [],
+      "allow": {
+        "domains": [],
+        "readPaths": [],
+        "writePaths": []
+      },
+      "unsafeFlags": [],
+      "sourceType": "anime"
+    }
+  ]
+}

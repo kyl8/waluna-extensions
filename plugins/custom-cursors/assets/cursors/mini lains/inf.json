@@ -1,0 +1,27 @@
+{
+  "header": "; Mini Lains",
+  "name": "Mini Lains",
+  "author": "kuro",
+  "description": "Animated mini Lain cursors converted for WebView.",
+  "format": "ani",
+  "preview": "lain front page shop.gif",
+  "cursors": {
+    "pointer": "normal select.ani",
+    "help": "help select.ani",
+    "work": "working in background.ani",
+    "busy": "busy.ani",
+    "cross": "precision select.ani",
+    "text": "text select.ani",
+    "hand": "handwriting.ani",
+    "unavailable": "unavailable.ani",
+    "vert": "vertical resize.ani",
+    "horz": "horizontal resize.ani",
+    "dgn1": "diagonal resize 1.ani",
+    "dgn2": "diagonal resize 2.ani",
+    "move": "move.ani",
+    "alternate": "alternate select.ani",
+    "link": "link select.ani",
+    "location": "location select.ani",
+    "person": "person select.ani"
+  }
+}

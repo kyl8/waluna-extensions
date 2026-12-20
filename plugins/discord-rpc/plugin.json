@@ -1,0 +1,45 @@
+{
+  "id": "discord-rpc",
+  "name": "Discord Rich Presence",
+  "version": "0.5.2",
+  "minWalunaVersion": "0.1.10",
+  "entry": "plugin.lua",
+  "description": "Mostra no Discord o que voce esta assistindo ou navegando no Waluna com capa, botoes e progresso.",
+  "author": "Waluna",
+  "enabled": true,
+  "media": "both",
+  "languages": ["pt-BR", "en"],
+  "nsfw": false,
+  "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/discord-rpc.jpg",
+  "platforms": ["desktop"],
+  "allow": {
+    "domains": [],
+    "readPaths": [],
+    "writePaths": []
+  },
+  "unsafeFlags": [],
+  "permissions": [
+    "discord:rpc",
+    "anime:read",
+    "episode:read",
+    "player:read",
+    "stream:read",
+    "page:read",
+    "storage:read",
+    "storage:write",
+    "time:read",
+    "log:write"
+  ],
+  "hooks": [
+    "on_app_start",
+    "on_plugin_disabled",
+    "on_stream_started",
+    "on_player_pause",
+    "on_player_resume",
+    "on_player_seek",
+    "on_player_ended",
+    "on_player_timeupdate",
+    "on_episode_change",
+    "on_page_changed"
+  ]
+}

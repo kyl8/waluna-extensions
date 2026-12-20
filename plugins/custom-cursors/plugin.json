@@ -1,0 +1,35 @@
+{
+  "id": "custom-cursors",
+  "name": "Custom Cursors",
+  "version": "1.0.0",
+  "minWalunaVersion": "0.1.10",
+  "entry": "plugin.lua",
+  "description": "Aplica cursores personalizados (.inf e inf.json) com preview visual exclusivamente dentro do Waluna.",
+  "author": "Waluna",
+  "enabled": true,
+  "media": "both",
+  "languages": ["pt-BR", "en"],
+  "nsfw": false,
+  "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/custom-cursors.jpg",
+  "platforms": ["desktop"],
+  "allow": {
+    "domains": [],
+    "readPaths": [],
+    "writePaths": []
+  },
+  "unsafeFlags": [],
+  "permissions": [
+    "log:write",
+    "assets:read",
+    "assets:write",
+    "ui:cursor",
+    "ui:settings",
+    "ui:style",
+    "ui:toast"
+  ],
+  "hooks": [
+    "on_app_start",
+    "on_plugin_disabled",
+    "on_settings_change"
+  ]
+}

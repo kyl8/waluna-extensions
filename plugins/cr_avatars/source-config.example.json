@@ -1,0 +1,8 @@
+{
+  "manifestUrl": "https://example.com/crunchyroll-avatar.json",
+  "timeoutMs": 30000,
+  "headers": {
+    "user-agent": "Mozilla/5.0",
+    "accept": "application/json"
+  }
+}
