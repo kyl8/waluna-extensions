@@ -10,8 +10,8 @@ gh:kyl8/waluna-extensions
 
 ## Conteúdo
 
-- **Plugins:** `discord-rpc`, `cr_avatars`, `custom-cursors`
-- **Sources:** `animefire`, `animesfhd`, `animezey`, `onlinecc`, `otakulogia`, `sushi`
+- **Plugins:** `discord-rpc`, `cr_avatars`, `cr_banners`, `custom-cursors`
+- **Sources:** `animefire`, `animesfhd`, `animezey`, `anitsu`, `anitsu-cartoons`, `onlinecc`, `otakulogia`, `sushi`
 - **Ícones:** `icons/<id>.jpg` (Serial Experiments Lain)
 - **Tipagens:** `types/waluna.d.ts` (JS) e `types/waluna.lua` (LuaLS)
 

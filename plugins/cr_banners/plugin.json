@@ -1,0 +1,47 @@
+{
+    "id":  "cr_banners",
+    "name":  "CR Banners",
+    "version":  "1.0.0",
+    "minWalunaVersion":  "0.1.11",
+    "entry":  "plugin.lua",
+    "description":  "Adiciona o pacote de banners estilo Crunchyroll ao seletor de perfis do Waluna.",
+    "author":  "Waluna",
+    "enabled":  true,
+    "media":  "both",
+    "languages":  [
+                      "pt-BR",
+                      "en"
+                  ],
+    "nsfw":  false,
+    "platforms":  [
+                      "desktop"
+                  ],
+    "allow":  {
+                  "domains":  [
+                                  "static.crunchyroll.com",
+                                  "*.crunchyroll.com"
+                              ],
+                  "readPaths":  [
+
+                                ],
+                  "writePaths":  [
+
+                                 ]
+              },
+    "unsafeFlags":  [
+
+                    ],
+    "permissions":  [
+                        "log:write",
+                        "profiles:banners",
+                        "schedule:read",
+                        "schedule:write",
+                        "assets:read",
+                        "assets:write",
+                        "http:request"
+                    ],
+    "hooks":  [
+                  "on_app_start",
+                  "on_cr_banners_refresh"
+              ]
+}

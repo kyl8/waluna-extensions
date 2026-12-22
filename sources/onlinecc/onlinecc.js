@@ -354,24 +354,31 @@ function parseDetailsHtml(html, anime) {
     }
   };
 
+  const seasonMarkerRe = /<span\b[^>]*class=["'][^"']*\bse-t\b[^"']*["'][^>]*>([\s\S]*?)<\/span>/gi;
+  const seasonTitleRe = /(?:temporada|season)\s*(\d+)/gi;
+  const findPrecedingSeason = (index) => {
+    const prefix = html.slice(0, index);
+    let season = 0;
+    let match;
+    seasonMarkerRe.lastIndex = 0;
+    while ((match = seasonMarkerRe.exec(prefix)) !== null) {
+      const parsed = Number.parseInt(stripTags(match[1]), 10);
+      if (Number.isInteger(parsed) && parsed > 0) season = parsed;
+    }
+    if (season > 0) return season;
+    seasonTitleRe.lastIndex = 0;
+    while ((match = seasonTitleRe.exec(prefix)) !== null) {
+      const parsed = Number.parseInt(match[1], 10);
+      if (Number.isInteger(parsed) && parsed > 0) season = parsed;
+    }
+    return season;
+  };
+
   let ulIndex = 0;
   let ulMatch;
   while ((ulMatch = ulRe.exec(html)) !== null) {
     ulIndex += 1;
-    const prefix = html.slice(Math.max(0, ulMatch.index - 600), ulMatch.index);
-    const seMatches = [...prefix.matchAll(/<span\b[^>]*class=["'][^"']*\bse-t\b[^"']*["'][^>]*>([\s\S]*?)<\/span>/gi)];
-    let season = 0;
-    if (seMatches.length > 0) {
-      const parsedSeason = Number.parseInt(stripTags(seMatches[seMatches.length - 1][1]), 10);
-      if (Number.isInteger(parsedSeason) && parsedSeason > 0) season = parsedSeason;
-    }
-    if (season <= 0) {
-      const titleMatches = [...prefix.matchAll(/(?:temporada|season)\s*(\d+)/gi)];
-      if (titleMatches.length > 0) {
-        const parsedSeason = Number.parseInt(titleMatches[titleMatches.length - 1][1], 10);
-        if (Number.isInteger(parsedSeason) && parsedSeason > 0) season = parsedSeason;
-      }
-    }
+    let season = findPrecedingSeason(ulMatch.index);
     if (season <= 0) season = ulIndex;
 
     const liRe = /<li\b[^>]*>([\s\S]*?)<\/li>/gi;

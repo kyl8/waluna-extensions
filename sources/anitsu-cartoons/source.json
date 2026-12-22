@@ -1,0 +1,66 @@
+{
+    "id":  "anitsu-cartoons",
+    "name":  "Twicestans Desenhos",
+    "iconUrl":  "https://nuvem.twicestans.moe/twice.png",
+    "version":  "1.0.9",
+    "file":  "./anitsu-cartoons.js",
+    "description":  "Desenhos e séries da pasta dedicada da Twicestans",
+    "sourceType":  "anime",
+    "contentType":  "direct_streaming",
+    "enabled":  true,
+    "priority":  31,
+    "hasImages":  false,
+    "contentSource":  true,
+    "authSessionSource":  "anitsu",
+    "hasAuth":  true,
+    "auth":  {
+                 "type":  "browser",
+                 "loginUrl":  "https://twicestans.moe/login/",
+                 "mobile":  {
+                                "startUrl":  "https://auth.twicestans.moe/auth/v1/authorize?provider=discord\u0026redirect_to={callbackUrlEncoded}",
+                                "mode":  "external_callback",
+                                "captureHosts":  [
+                                                     "twicestans.moe",
+                                                     "nuvem.twicestans.moe",
+                                                     "auth.twicestans.moe"
+                                                 ],
+                                "cookieNamePrefixes":  [
+                                                           "sb-auth-auth-token",
+                                                           "sb-qzrxxwizigfdcpmwkztq-auth-token"
+                                                       ],
+                                "accessTokenParam":  "access_token",
+                                "refreshTokenParam":  "refresh_token"
+                            },
+                 "renewUrl":  "https://auth.twicestans.moe/auth/v1/token?grant_type=refresh_token",
+                 "renewHeaders":  {
+                                      "apikey":  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzkxNzMwNDI5LCJleHAiOjE5NDk0MTA0Mjl9.vVKdnGvA4q4lZyZlLzQeO7qjc3J8kUlfnEke495fgjU",
+                                      "authorization":  "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzkxNzMwNDI5LCJleHAiOjE5NDk0MTA0Mjl9.vVKdnGvA4q4lZyZlLzQeO7qjc3J8kUlfnEke495fgjU",
+                                      "content-type":  "application/json"
+                                  },
+                 "testUrl":  "https://nuvem.twicestans.moe/api/files?path=Desenhos%2FS%C3%A9ries"
+             },
+    "matching":  {
+                     "requiresManualSelection":  false,
+                     "candidateIdFields":  [
+                                               "path",
+                                               "url",
+                                               "id"
+                                           ],
+                     "candidateRequirements":  {
+                                                   "isDirectory":  true
+                                               }
+                 },
+    "country":  "BR",
+    "language":  [
+                     "pt-BR"
+                 ],
+    "timeoutMs":  90000,
+    "minWalunaVersion":  "0.1.10",
+    "platforms":  [
+                      "desktop",
+                      "mobile"
+                  ],
+    "nsfw":  false,
+    "media":  "both",
+    "author":  "Waluna"
+}

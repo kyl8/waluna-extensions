@@ -1,7 +1,7 @@
 {
     "id":  "onlinecc",
     "name":  "AnimesOnlineCC",
-    "version":  "1.0.1",
+    "version":  "1.0.2",
     "file":  "./onlinecc.js",
     "description":  "AnimesOnlineCC HTML source with multi-audio iframe/Blogger/Anidrive extraction",
     "sourceType":  "anime",
