@@ -1,0 +1,42 @@
+{
+    "id": "anibunker",
+    "name": "AniBunker",
+    "version": "1.0.0",
+    "file": "./anibunker.js",
+    "description": "AniBunker direct streaming source (Legendado & Dublado) with HD+ / HD 2 / HD 3 / Nativo priority",
+    "sourceType": "anime",
+    "contentType": "direct_streaming",
+    "enabled": true,
+    "priority": 18,
+    "hasImages": true,
+    "hasAuth": false,
+    "auth": {
+        "type": "none"
+    },
+    "matching": {
+        "requiresManualSelection": true,
+        "candidateIdFields": [
+            "id",
+            "url",
+            "href",
+            "slug"
+        ],
+        "candidateRequirements": {
+            "idPattern": "^(?:https?:\\/\\/(?:www\\.)?anibunker\\.com\\/anime\\/)?[a-z0-9][a-z0-9-]*\\/?$"
+        }
+    },
+    "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/anibunker.png",
+    "country": "BR",
+    "language": [
+        "pt-BR"
+    ],
+    "timeoutMs": 25000,
+    "minWalunaVersion": "0.1.10",
+    "platforms": [
+        "desktop",
+        "mobile"
+    ],
+    "nsfw": false,
+    "media": "both",
+    "author": "Waluna"
+}
