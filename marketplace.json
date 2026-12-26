@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Waluna Extensions",
-  "updatedAt": "2026-12-26T04:32:14.268Z",
+  "updatedAt": "2026-12-26T06:04:15.810Z",
   "items": [
     {
       "id": "cr_avatars",
@@ -10,7 +10,9 @@
       "version": "1.1.0",
       "minWalunaVersion": "0.1.11",
       "platforms": [
-        "desktop"
+        "desktop",
+        "mobile",
+        "android"
       ],
       "media": "both",
       "languages": [
@@ -46,7 +48,7 @@
         {
           "path": "original-avatar.json",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/cr_avatars/original-avatar.json",
-          "sha256": "ed8c8a8543c82acae953396fb050867359c8e371edbf406a611768f461299477"
+          "sha256": "fe08916654467ac47375a35a8156f563b2e5a7cb76c6352802082e88bb057156"
         },
         {
           "path": "source-config.example.json",
@@ -62,7 +64,9 @@
       "version": "1.0.0",
       "minWalunaVersion": "0.1.11",
       "platforms": [
-        "desktop"
+        "desktop",
+        "mobile",
+        "android"
       ],
       "media": "both",
       "languages": [
@@ -75,7 +79,7 @@
       "iconUrl": null,
       "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/cr_banners/plugin.json",
       "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/cr_banners/plugin.lua",
-      "sha256": "16f1e826f3a6a6170578379ff91a2d2aa6a2f31e892bd6fcddb846d928e4b7d9",
+      "sha256": "0f83a6067b5e77ef1f6edbd9f5cbcc8e387ca64c11a357b036a75ae3cedfc82a",
       "permissions": [
         "log:write",
         "profiles:banners",
@@ -98,7 +102,7 @@
         {
           "path": "original-banner.json",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/cr_banners/original-banner.json",
-          "sha256": "d832c29bee93424d9ca9276f2ff189dca1b490b918cc0162eb0bf1f3df2a42f8"
+          "sha256": "6d1f20ceea6db77cc1331ec9104b26150ce5f81910d392e44c6e0262a147aab2"
         }
       ]
     },
@@ -187,7 +191,7 @@
         {
           "path": "assets/cursors/classic/Install.inf",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/classic/Install.inf",
-          "sha256": "b52eff4577c2e1c0136807aff468453d81050e762a57e0e0131347d5ef69dff0"
+          "sha256": "013f2bb8f09d9861d7bb89ab3aae373af5157fa3f33ef544256068802d6b7fcb"
         },
         {
           "path": "assets/cursors/classic/png/01_normal.png",
@@ -317,7 +321,7 @@
         {
           "path": "assets/cursors/cyber/Install.inf",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/cyber/Install.inf",
-          "sha256": "86e891aaa97da8d24e3f843082f6a0b962a6b6e42d7bbc46b391fe601dbc602d"
+          "sha256": "4f5a1259b2c332f119d66e707874a1eee0ac3a791ef98020a7ce122bc31c32d4"
         },
         {
           "path": "assets/cursors/cyber/png/01_normal.png",
@@ -477,7 +481,7 @@
         {
           "path": "assets/cursors/mini lains/readme.txt",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/mini%20lains/readme.txt",
-          "sha256": "b528ce482eccd7e0db8cfe17565de155a4c5962f590765f447ecea944b8200f5"
+          "sha256": "9f6e49196246dbc6f626f02fa136ba1d6bbfc97c0912b94749131ff68837da42"
         },
         {
           "path": "assets/cursors/mini lains/text select.ani",
@@ -582,7 +586,7 @@
         {
           "path": "assets/cursors/refined/Install.inf",
           "url": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/plugins/custom-cursors/assets/cursors/refined/Install.inf",
-          "sha256": "67f6b586ace7316261917860e4c4e948e38a1c09ed71174c2d0e23d6e846eea0"
+          "sha256": "34e3b944870d3554ef4331ce9bbacaac2142f03311d16619d7508a5912cc8922"
         },
         {
           "path": "assets/cursors/refined/png/01_normal.png",
@@ -726,7 +730,7 @@
       "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/anibunker.png",
       "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/anibunker/source.json",
       "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/anibunker/anibunker.js",
-      "sha256": "2d73d25da3952395378e6989cf4955d141762f16c4bd43ac16e7eada025a213e",
+      "sha256": "ca8d05682475386a98ea04f295d5b39e46d9817b31eaa048365e8088bba5db49",
       "permissions": [],
       "allow": {
         "domains": [],
@@ -756,7 +760,7 @@
       "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/animefire.jpg",
       "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/animefire/source.json",
       "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/animefire/animefire.js",
-      "sha256": "c34a8b3afa60ab0c579b5378d091bfafc32f7cc418c0a91a27d364733727834b",
+      "sha256": "b675eab6c773230733f7940df2075402d33b1c26674979dd468b4643a82ad25b",
       "permissions": [],
       "allow": {
         "domains": [],
@@ -846,7 +850,7 @@
       "iconUrl": "https://nuvem.twicestans.moe/twice.png",
       "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/anitsu/source.json",
       "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/anitsu/anitsu.js",
-      "sha256": "2f093a8b638e0523b7cd96b73d9445cc5715aa42ee2dc150a0f7b96e6e017d33",
+      "sha256": "d5b485894166ce1d3b80100d45c06eb2201c783a165ff965ca8f1936ff87ed9b",
       "permissions": [],
       "allow": {
         "domains": [],
@@ -876,7 +880,7 @@
       "iconUrl": "https://nuvem.twicestans.moe/twice.png",
       "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/anitsu-cartoons/source.json",
       "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/anitsu-cartoons/anitsu-cartoons.js",
-      "sha256": "0b3d356313b6d471296d330cb5e41275c92865a0592eb8bc436400d37e872e9a",
+      "sha256": "6804fe07685f9d58caad93394bb6814ac7088294c4b8cfeabaeda8d38f5085ee",
       "permissions": [],
       "allow": {
         "domains": [],
@@ -906,7 +910,7 @@
       "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/onlinecc.jpg",
       "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/onlinecc/source.json",
       "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/onlinecc/onlinecc.js",
-      "sha256": "303339c1010594292560984b1a0cdeca12f64aeba8f730554d1910a96d997d2c",
+      "sha256": "8d60cab91686d2b4bbfe245594864e7fe4b502dfb067c584faaab2cf124211d1",
       "permissions": [],
       "allow": {
         "domains": [],
@@ -966,7 +970,7 @@
       "iconUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/sushi.jpg",
       "manifestUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/sushi/source.json",
       "payloadUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/sources/sushi/sushi.js",
-      "sha256": "d0d19d8861aa65ee7124b60d51f47e785ac67e9f2f4f4450757469b592cd976e",
+      "sha256": "91202d718887e4efc99c9a0c89fedb0321bd5c3d690195831302095b502faa6d",
       "permissions": [],
       "allow": {
         "domains": [],

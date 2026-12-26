@@ -14,7 +14,9 @@
                   ],
     "nsfw":  false,
     "platforms":  [
-                      "desktop"
+                      "desktop",
+                      "mobile",
+                      "android"
                   ],
     "allow":  {
                   "domains":  [

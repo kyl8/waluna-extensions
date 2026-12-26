@@ -15,7 +15,9 @@
     "nsfw":  false,
     "iconUrl":  "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/icons/cr_avatars.jpg",
     "platforms":  [
-                      "desktop"
+                      "desktop",
+                      "mobile",
+                      "android"
                   ],
     "allow":  {
                   "domains":  [
