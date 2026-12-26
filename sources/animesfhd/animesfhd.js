@@ -475,9 +475,9 @@ async function loadDetails(anime) {
       if (!episodeId || seenEpisodeIds.has(episodeId)) continue;
       seenEpisodeIds.add(episodeId);
 
-      const number = Number(ep?.episode_number || 0);
-      if (season > 0 && number > 0) {
-        const key = slotKey(season, number);
+      const rawNumber = Number(ep?.episode_number || 0);
+      if (season > 0 && rawNumber > 0) {
+        const key = slotKey(season, rawNumber);
         const prev = slots.get(key);
         if (prev && prev.version !== id) {
           const target = outEpisodes[prev.index];
@@ -490,10 +490,10 @@ async function loadDetails(anime) {
         }
       }
 
-      const title = String(ep?.title || "").trim() || (number > 0 ? `Episódio ${number}` : "Episódio");
+      const title = String(ep?.title || "").trim() || (rawNumber > 0 ? `Episódio ${rawNumber}` : "Episódio");
       outEpisodes.push({
         id: episodeId,
-        number,
+        number: rawNumber,
         season: season > 0 ? season : undefined,
         title,
         url: `${SITE_URL}/episod/${episodeId}`,
@@ -501,7 +501,8 @@ async function loadDetails(anime) {
           id: episodeId,
           animeId: id,
           season: season > 0 ? season : undefined,
-          number,
+          number: rawNumber,
+          remoteNumber: rawNumber,
           audio,
         },
       });
@@ -509,6 +510,33 @@ async function loadDetails(anime) {
   }
 
   outEpisodes.sort((a, b) => (a.season || 0) - (b.season || 0) || a.number - b.number);
+
+  // When AnimesFHD splits a long series into multiple seasons that each restart at episode 1
+  // (e.g. Hunter x Hunter 2011 with 9 arcs), assign continuous episode numbers so clients
+  // never stack duplicate "EP 1" entries at the top while keeping raw.remoteNumber intact.
+  const distinctSeasons = new Set(outEpisodes.map((ep) => ep.season || 0).filter((s) => s > 0));
+  if (distinctSeasons.size > 1) {
+    let seenDup = false;
+    const seenNums = new Set();
+    for (const ep of outEpisodes) {
+      if (ep.number > 0) {
+        if (seenNums.has(ep.number)) {
+          seenDup = true;
+          break;
+        }
+        seenNums.add(ep.number);
+      }
+    }
+    if (seenDup) {
+      let running = 0;
+      for (const ep of outEpisodes) {
+        running += 1;
+        ep.number = running;
+        if (ep.raw) ep.raw.number = running;
+      }
+    }
+  }
+
   const model = normalizeSeriesItem(firstPage.series);
   return {
     ...(typeof anime === "object" && anime ? anime : {}),
@@ -522,7 +550,7 @@ async function loadDetails(anime) {
 export default {
   id: "animesfhd",
   name: "AnimesFHD",
-  version: "1.0.0",
+  version: "1.0.1",
   hasImages: true,
 
   async search(query, context = {}) {
@@ -575,7 +603,7 @@ export default {
     const mainPayload = await fetchEpisodePayload(epId);
     const owner = String(mainPayload.episode.series_id);
     const expectedAnimeId = extractSeriesId(episode?.animeId || episode?.raw?.animeId || "");
-    const expectedNumber = Number(episode?.number || 0);
+    const expectedNumber = Number(episode?.raw?.remoteNumber ?? episode?.number ?? 0);
     const expectedSeason = Number(episode?.season || episode?.raw?.season || 0);
 
     let validOwner = !expectedAnimeId || owner === expectedAnimeId;

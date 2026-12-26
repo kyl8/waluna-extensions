@@ -1,7 +1,7 @@
 {
     "id":  "animesfhd",
     "name":  "AnimesFHD",
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "file":  "./animesfhd.js",
     "description":  "AnimesFHD REST API source with multi-season/audio resolution and HLS/MP4 streaming",
     "sourceType":  "anime",
