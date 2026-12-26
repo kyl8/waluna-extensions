@@ -1,24 +1,12 @@
-# waluna-extensions
-
-Repositório oficial de **Sources** e **Plugins** do **Waluna** (SDK v2).
-
-Adicione no Waluna em **Marketplace → Repositórios** com:
-
-```text
-gh:kyl8/waluna-extensions
-```
-
-## Conteúdo
-
-- **Plugins:** `discord-rpc`, `cr_avatars`, `cr_banners`, `custom-cursors`
-- **Sources:** `animefire`, `animesfhd`, `animezey`, `anitsu`, `anitsu-cartoons`, `onlinecc`, `otakulogia`, `sushi`
-- **Ícones:** `icons/<id>.jpg` (Serial Experiments Lain)
-- **Tipagens:** `types/waluna.d.ts` (JS) e `types/waluna.lua` (LuaLS)
-
-## Atualizar índice
-
-```bash
-node scripts/build-index.mjs
-```
-
-> **Nota Lua:** `end` é palavra reservada em Lua; em `waluna.skip.set_segments`, use `["end"] = 180`.
+<div align="center">
+  <br />
+  <a href="https://waluna.kyl8.dev">
+    <img src="https://raw.githubusercontent.com/kyl8/waluna/main/wiki/public/logo.svg" alt="Waluna" width="220" />
+  </a>
+  <br /><br />
+  <p>Repositório oficial de extensões do Waluna.</p>
+  <p>
+    <a href="https://waluna.kyl8.dev"><strong>waluna.kyl8.dev</strong></a>
+  </p>
+  <br />
+</div>
