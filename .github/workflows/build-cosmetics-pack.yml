@@ -28,6 +28,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: waluna-extensions-main
+  cancel-in-progress: false
+
 jobs:
   build-cosmetics:
     runs-on: ubuntu-latest
@@ -92,7 +96,14 @@ jobs:
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git add cosmetics plugins/avatar_decorations/pack.json marketplace.json
             git commit -m "chore: rebuild avatar decorations pack and marketplace.json"
-            git push
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git checkout --theirs marketplace.json || true
+              node scripts/build-index.mjs
+              git add marketplace.json
+              GIT_EDITOR=true git rebase --continue
+            fi
+            git push origin main
           else
             echo "Cosmetics pack and marketplace.json are already up to date."
           fi
