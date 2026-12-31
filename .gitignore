@@ -1,0 +1,8 @@
+# Keep mirrored third-party cosmetic media out of git; pack.json references upstream CDNs directly
+# and Waluna core/ caches equipped assets locally on disk.
+/cosmetics/assets/
+/cosmetics/backup/
+/.tools-waluna/
+node_modules/
+.DS_Store
+Thumbs.db

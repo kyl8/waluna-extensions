@@ -21,9 +21,9 @@ on:
         type: boolean
         default: true
       no_assets:
-        description: "Catalog-only pack.json without committing fallback /cosmetics/assets files"
+        description: "Catalog-only pack.json without committing /cosmetics/assets media files (recommended)"
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: write
@@ -58,12 +58,12 @@ jobs:
           node-version: 22
 
       - name: Install ffmpeg for WebP animation conversion
-        if: ${{ inputs.no_assets != true && inputs.convert_webp != false }}
+        if: ${{ inputs.no_assets == false && inputs.convert_webp != false }}
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends ffmpeg
 
-      - name: Build cosmetics pack.json, fallback assets, and marketplace.json
+      - name: Build cosmetics pack.json and marketplace.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           WALUNA_COSMETICS_BUILDER_DIR: ${{ github.workspace }}/.tools-waluna/tools/cosmetics-builder
@@ -72,7 +72,7 @@ jobs:
           if [ "${{ inputs.convert_webp }}" = "false" ]; then
             ARGS+=("--convert-webp=false")
           fi
-          if [ "${{ inputs.no_assets }}" = "true" ]; then
+          if [ "${{ inputs.no_assets }}" != "false" ]; then
             ARGS+=("--no-assets")
           fi
           if [ -n "${{ inputs.sources }}" ]; then
@@ -91,10 +91,10 @@ jobs:
 
       - name: Commit updated cosmetics pack and marketplace.json
         run: |
-          if git status --porcelain cosmetics plugins/avatar_decorations/pack.json marketplace.json | grep -q .; then
+          if git status --porcelain cosmetics/pack.json plugins/avatar_decorations/pack.json marketplace.json | grep -q .; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add cosmetics plugins/avatar_decorations/pack.json marketplace.json
+            git add cosmetics/pack.json plugins/avatar_decorations/pack.json marketplace.json
             git commit -m "chore: rebuild avatar decorations pack and marketplace.json"
             git fetch origin main
             if ! git rebase origin/main; then
