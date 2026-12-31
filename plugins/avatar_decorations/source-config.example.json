@@ -1,0 +1,10 @@
+{
+  "packUrl": "https://raw.githubusercontent.com/kyl8/waluna-extensions/main/cosmetics/pack.json",
+  "catalogUrl": "https://raw.githubusercontent.com/3limssmile/Discord-Profile-Editor/main/editor/js/catalog.js",
+  "decorUrl": "https://decor.fieryflames.dev/api/decorations/presets",
+  "wickstudioUrl": "https://raw.githubusercontent.com/wickstudio/Discord-Avatar-Decoration-Bot/main/effects.json",
+  "collectiblesFile": "collectibles-capture.json",
+  "enableThreeLims": true,
+  "enableDecor": true,
+  "enableWickstudio": true
+}

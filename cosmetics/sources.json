@@ -1,0 +1,96 @@
+{
+  "packId": "avatar-decorations",
+  "packName": "Avatar Decorations",
+  "version": "1.1.0",
+  "sources": [
+    {
+      "id": "custom",
+      "type": "custom",
+      "enabled": true,
+      "priority": 1,
+      "path": "./custom",
+      "category": "custom",
+      "notes": "Highest-priority local folder for custom decorations, nameplates, and profile effects."
+    },
+    {
+      "id": "decor",
+      "type": "decor",
+      "enabled": true,
+      "priority": 2,
+      "url": "https://decor.fieryflames.dev/api/decorations/presets",
+      "cdnUrl": "https://ugc.decor.fieryflames.dev",
+      "repo": "decor-discord/vendetta-plugin",
+      "category": "community",
+      "notes": "Decor / Vencord public community presets and CDN."
+    },
+    {
+      "id": "3limssmile",
+      "type": "3limssmile",
+      "enabled": true,
+      "priority": 3,
+      "repo": "3limssmile/Discord-Profile-Editor",
+      "url": "https://raw.githubusercontent.com/3limssmile/Discord-Profile-Editor/main/editor/js/catalog.js",
+      "category": "effects",
+      "notes": "Parses editor/js/catalog.js for Avatar Decorations, Nameplates, and multi-layer Profile Effects."
+    },
+    {
+      "id": "itspi3141",
+      "type": "itspi3141",
+      "enabled": true,
+      "priority": 4,
+      "repo": "ItsPi3141/discord-fake-avatar-decorations",
+      "category": "presets",
+      "notes": "Checks repo branch/manifests for APNG presets (gracefully detects DMCA takedown or reads local path override)."
+    },
+    {
+      "id": "juleszytb",
+      "type": "juleszytb",
+      "enabled": true,
+      "priority": 5,
+      "repo": "JulesZYTB/discord-collectibles-downloader",
+      "subpath": "discord_collectibles/Avatar_Decorations",
+      "category": "collectibles",
+      "notes": "Ingests discord_collectibles/Avatar_Decorations/ and Nameplates/ prioritizing Animated/ over Static/."
+    },
+    {
+      "id": "wickstudio",
+      "type": "wickstudio",
+      "enabled": true,
+      "priority": 6,
+      "repo": "wickstudio/Discord-Avatar-Decoration-Bot",
+      "url": "https://raw.githubusercontent.com/wickstudio/Discord-Avatar-Decoration-Bot/main/effects.json",
+      "category": "decorations",
+      "notes": "Parses effects.json and normalizes Discord CDN preset URLs with ?size=288&passthrough=true."
+    },
+    {
+      "id": "hayanaga",
+      "type": "hayanaga",
+      "enabled": true,
+      "priority": 7,
+      "repo": "Hayanaga/SillyTavern-AvatarDecorations-CSS",
+      "subpath": "dc-decorations",
+      "category": "anime",
+      "notes": "Ingests dc-decorations animated APNG pack."
+    },
+    {
+      "id": "dev-rick",
+      "type": "dev-rick",
+      "enabled": true,
+      "priority": 8,
+      "repo": "Dev-Rick-C137/Discord-Shop-Assets",
+      "path": "./dev-rick-assets",
+      "category": "shop",
+      "notes": "Ingests downloaded local folder; inspects magic bytes + acTL so animated copies from other sources win deduplication."
+    },
+    {
+      "id": "profilecord",
+      "type": "profilecord",
+      "enabled": true,
+      "priority": 9,
+      "url": "https://profilecord.com/discord-avatar-decoration-maker/",
+      "path": "./profilecord-assets",
+      "category": "presets",
+      "notes": "Reads public decoration list if cleanly accessible; gracefully skips if gated and supports local profilecord folder."
+    }
+  ]
+}

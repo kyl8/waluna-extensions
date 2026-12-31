@@ -282,6 +282,15 @@ waluna.profiles = {}
 ---@param rel_path string
 ---@return integer
 function waluna.profiles.register_avatar_manifest(rel_path) end
+---@param rel_path? string Defaults to `"pack.json"`
+---@return integer
+function waluna.profiles.register_decoration_manifest(rel_path) end
+---@param pack table Standard `pack.json` manifest table
+---@return integer
+function waluna.profiles.register_decoration_pack(pack) end
+---@param url string Remote `pack.json` HTTPS URL
+---@return integer
+function waluna.profiles.register_decoration_url(url) end
 
 waluna.discord = {}
 ---@param activity table

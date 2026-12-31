@@ -1,0 +1,46 @@
+{
+  "id": "avatar_decorations",
+  "name": "Avatar Decorations",
+  "version": "1.1.0",
+  "minWalunaVersion": "0.1.17",
+  "entry": "plugin.lua",
+  "description": "Monta e atualiza automaticamente o catálogo de decorações de avatar, nameplates e efeitos de perfil direto das fontes (3limssmile, Decor, Wickstudio ou captura Discord collectibles-categories/v2), com snapshots locais e fallback offline.",
+  "author": "Waluna",
+  "enabled": true,
+  "media": "both",
+  "languages": [
+    "pt-BR",
+    "en"
+  ],
+  "nsfw": false,
+  "platforms": [
+    "desktop",
+    "mobile",
+    "android"
+  ],
+  "allow": {
+    "domains": [
+      "raw.githubusercontent.com",
+      "decor.fieryflames.dev",
+      "discord.com"
+    ],
+    "readPaths": [],
+    "writePaths": []
+  },
+  "unsafeFlags": [],
+  "permissions": [
+    "log:write",
+    "profiles:decorations",
+    "schedule:read",
+    "schedule:write",
+    "assets:read",
+    "assets:write",
+    "http:request",
+    "storage:read",
+    "storage:write"
+  ],
+  "hooks": [
+    "on_app_start",
+    "on_avatar_decorations_refresh"
+  ]
+}
